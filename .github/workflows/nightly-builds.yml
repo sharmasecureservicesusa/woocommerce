@@ -1,7 +1,5 @@
 name: Nightly builds
-on:
-  schedule:
-    - cron: '0 0 * * *' # Run at 12 AM UTC.
+on: workflow_dispatch
 jobs:
   build:
     name: Nightly builds
