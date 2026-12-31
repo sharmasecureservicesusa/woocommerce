@@ -1,6 +1,5 @@
 name: Build zip for PR
-on:
-  pull_request
+on: workflow_dispatch
 jobs:
   build:
     name: Build zip for PR
